@@ -30,9 +30,9 @@ export const createNote = async (req, res) => {
     });
 
     res.status(201).json({
-      shareableUrl: `${process.env.BASE_URL}/note/${noteId}`,
-      password: generatedPassword,
-    });
+    id: noteId,
+    password: generatedPassword,
+     });
 
   } catch (error) {
     console.error(error);
